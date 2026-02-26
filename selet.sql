@@ -1,0 +1,1 @@
+SELECT ano FROM aluno

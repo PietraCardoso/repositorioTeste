@@ -1,0 +1,36 @@
+.pai {
+    display: flex;
+    justify-content: space-between;
+}
+
+.mae{
+    background-color: aqua;
+}
+
+.diva {
+ background-color: rgb(255, 255, 255);
+ border-radius: 20px;
+ height: 100px;
+ width: 100px;
+}
+
+nav{
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul{
+ display: flex;
+ list-style-type: none;
+ gap:45px;
+}
+
+img {
+    height: 50px;
+    width: 50px;
+}
+
+body{
+    background-color: rgb(88, 189, 247);
+}
